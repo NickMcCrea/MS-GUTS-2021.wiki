@@ -24,7 +24,7 @@
 * [Main PixelVision Site](https://pixelvision8.github.io/PixelVision8Website/)
 * [API Documentation](https://github.com/PixelVision8/PixelVision8/wiki)
 * [The Atom IDE](https://atom.io/). A nice Lua editor with PixelVision 8 integration, once you get tired of staring at your code through a letterbox. 
-* [Sample Workspace that shows how to do some simple things, including a collision implementation.](https://github.com/NickMcCrea/MS-GUTS-2021/blob/master/Samples/MSGameJamTemplate.zip)
+* [Sample Workspace that shows how to do some simple things, including a collision implementation.](https://github.com/NickMcCrea/MS-GUTS-2021/blob/master/Samples/)
 
 
 # Judging Criteria
