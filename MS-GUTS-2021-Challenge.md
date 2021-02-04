@@ -4,7 +4,7 @@ Let's take a break from lockdown with the **EscapeJam**
 
 
 * **Build a game using the [PixelVision 8 Fantasy Console](https://pixelvision8.github.io/PixelVision8Website/)**
-* The theme is **Escape**, **Explore**, or 
+* The theme is **Escape**, **Explore**, or **Freedom**
 
 
 # Rules / Guidelines
