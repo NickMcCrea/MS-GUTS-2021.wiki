@@ -5,13 +5,15 @@ Let's take a break from lockdown with the **EscapeJam**
 
 * **Build a game using the [PixelVision 8 Fantasy Console](https://pixelvision8.github.io/PixelVision8Website/)**
 * The theme is **Escape**, **Explore**, or **Freedom**
+* Submit a **PV8 cartridge** for judging before the deadline!
 
 
 # Rules / Guidelines
 
 * Use the default PixelVision8 chips. We want 8-bit stylings, please, in glorious pixel-vision. 
-* You can use external editors for code. 
-*  
+* You can use external editors for code (e.g. Atom - link below). 
+* Stick to the PixelVision tools for art / sound. 
+
 
 # Useful Links
 
@@ -21,5 +23,18 @@ Let's take a break from lockdown with the **EscapeJam**
 
 # Judging Criteria
 
+We'll score the games in the following categories:
+
+* **Art**. How good are your 8-bit pixel skills.
+* **Sound / music**. Can you wring a decent tune out of these tools, and make the perfect jump sound?
+* **Gameplay**. How fun is it?
+* **Use of theme**. Did you stick to the theme? Did you do anything particularly imaginative?
+
+Games will be scored in each category, and totaled for an overall winner. 
 
 # Tips
+
+* AV software may interfere with the console (e.g. we have seen AVG prevent the console from writing to disk).
+* Probably best to use Atom for code, unless you hate yourself. The docs tell you what packages to install in Atom to give you proper PixelVision code-complete etc. Very handy.
+* We don't know much more about PixelVision than you do. **Read the docs! They're excellent**. 
+
