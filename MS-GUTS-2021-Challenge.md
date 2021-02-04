@@ -5,7 +5,7 @@
 
 * **Build a game using the [PixelVision 8 Fantasy Console](https://pixelvision8.github.io/PixelVision8Website/)**
 * The game should be themed - theme is **Escape**, **Explore**, or **Freedom**
-* Submit a **PV8 cartridge** for judging before the deadline!
+* Submit a **PV8 workspace** for judging before the deadline!
 
 ![](https://img.itch.zone/aW1nLzE3NTYzNzIucG5n/original/sVftYM.png)
 
