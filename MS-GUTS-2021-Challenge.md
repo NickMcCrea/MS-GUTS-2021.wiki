@@ -44,4 +44,5 @@ Games will be scored out of 10 in each category, and totaled for an overall winn
 * Probably best to use Atom for code, unless you hate yourself. The docs tell you what packages to install in Atom to give you proper PixelVision code-complete etc. Very handy. See [here for steps.](https://github.com/PixelVision8/PixelVision8/wiki/tools#external-editors)
 * We don't know much more about PixelVision than you do. **Read the docs! They're excellent**. 
 * If you're cool, you'll enable the "CRT" option in the settings menu, for extra retro feel. 
+* There's a bug with the eraser tool in the tilemap editor. Just draw a blank sprite on a tile you want to remove, instead. 
 
