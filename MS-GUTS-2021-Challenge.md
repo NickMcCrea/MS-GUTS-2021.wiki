@@ -13,8 +13,8 @@
 # Rules / Guidelines
 
 * Use the default PixelVision8 chips. We want 8-bit stylings, please, in glorious pixel-vision. 
-* You can use external editors for code (e.g. Atom - link below). 
-* Stick to the PixelVision tools for art / sound. 
+* You can use external editors for code (e.g. Atom - link below).
+* You can use external editors for sprites / tilemaps / music if you prefer, as long as you import into PixelVision.  
 
 ![](https://img.itch.zone/aW1nLzI1NjQ5MjIucG5n/original/d4hIbB.png)
 
@@ -36,7 +36,7 @@ We'll score the games in the following categories:
 * **Gameplay**. How fun is it?
 * **Use of theme**. Did you stick to the theme? Did you do anything particularly imaginative?
 
-Games will be scored in each category, and totaled for an overall winner. 
+Games will be scored out of 10 in each category, and totaled for an overall winner. 
 
 # Tips
 
