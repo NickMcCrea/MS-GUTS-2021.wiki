@@ -1,6 +1,6 @@
 # The Challenge
 
-### Let's take a break from lockdown with the **EscapeJam**
+### Let's take a break from lockdown with the _EscapeJam_
 
 
 * **Build a game using the [PixelVision 8 Fantasy Console](https://pixelvision8.github.io/PixelVision8Website/)**
