@@ -7,6 +7,8 @@ Let's take a break from lockdown with the **EscapeJam**
 * The theme is **Escape**, **Explore**, or **Freedom**
 * Submit a **PV8 cartridge** for judging before the deadline!
 
+![](https://img.itch.zone/aW1nLzE3NTYzNzIucG5n/original/sVftYM.png)
+
 
 # Rules / Guidelines
 
