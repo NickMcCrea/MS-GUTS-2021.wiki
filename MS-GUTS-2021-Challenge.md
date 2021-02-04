@@ -16,6 +16,8 @@ Let's take a break from lockdown with the **EscapeJam**
 * You can use external editors for code (e.g. Atom - link below). 
 * Stick to the PixelVision tools for art / sound. 
 
+![](https://img.itch.zone/aW1nLzI1NjQ5MjIucG5n/original/d4hIbB.png)
+
 
 # Useful Links
 
