@@ -40,6 +40,7 @@ Games will be scored out of 10 in each category, and totaled for an overall winn
 
 # Tips
 
+* **Backup your work**. Get it under some kind of source control, or make backup copies. 
 * AV software may interfere with the console (e.g. we have seen AVG prevent the console from writing to disk).
 * Probably best to use Atom for code, unless you hate yourself. The docs tell you what packages to install in Atom to give you proper PixelVision code-complete etc. Very handy. See [here for steps.](https://github.com/PixelVision8/PixelVision8/wiki/tools#external-editors)
 * We don't know much more about PixelVision than you do. **Read the docs! They're excellent**. 
