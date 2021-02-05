@@ -13,6 +13,7 @@
 # Rules / Guidelines
 
 * Use the default PixelVision8 chips. We want 8-bit stylings, please, in glorious pixel-vision. 
+** With appropriate justification, you can alter the default constraints (e.g. memory). If you can build something awesome with a little extra headroom, we're ok with that!
 * You can use external editors for code (e.g. Atom - link below).
 * You can use external editors for sprites / tilemaps / music if you prefer, as long as you import into PixelVision.  
 
